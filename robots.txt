@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portofolio-akhsan-iqmal-khaqiqi.vercel.app/sitemap.xml
